@@ -27,7 +27,7 @@ first. `fix` also re-checks the audit against current code before editing.
 Via the [skills](https://www.skills.sh) CLI (works with Claude Code, Cursor, etc.):
 
 ```
-npx skills add <owner>/ux-skill
+npx skills add Delanyo32/ux-skill
 ```
 
 Or copy the skill folder into your Claude skills directory by hand:
